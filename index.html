@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>ArmourMind Infotech | Autonomous AI Cybersecurity</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="ArmourMind Infotech is an AI-powered autonomous penetration testing and cybersecurity defense platform.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= ANIMATED BACKGROUND ================= -->
+
+<div class="animated-bg">
+<svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+
+<path class="line line1"
+d="M0,160 C240,220 480,100 720,160 C960,220 1200,120 1440,180"/>
+
+<path class="line line2"
+d="M0,200 C300,120 600,260 900,160 C1200,80 1440,220 1440,220"/>
+
+<path class="line line3"
+d="M0,120 C200,60 400,200 700,120 C1000,40 1200,200 1440,140"/>
+
+</svg>
+</div>
+
+<canvas id="bgScene"></canvas>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+<div class="logo">
+<img src="pic.png" alt="ArmourMind Logo">
+<span>ArmourMind <strong>Infotech</strong></span>
+</div>
+
+<nav>
+<ul class="nav-links">
+<li><a href="platform.html">Platform</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="capabilities.html">Capabilities</a></li>
+<li><a href="partners.html">Partners</a></li>
+<li><a href="about.html">Company</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<div class="nav-actions">
+<a href="login.html" class="login-btn">Login</a>
+<a href="demo.html" class="demo-btn">Request Demo</a>
+</div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Autonomous AI Penetration Testing<br>
+& Intelligent Cyber Defense
+</h1>
+
+<p>
+A fully autonomous AI cybersecurity platform that discovers
+vulnerabilities, simulates exploit paths, explains attack chains,
+and activates intelligent defense within one unified system.
+</p>
+
+<div class="hero-buttons">
+<a href="platform.html" class="primary-btn">Explore Platform</a>
+<a href="demo.html" class="secondary-btn">Request Enterprise Demo</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SECURITY SCANNER ================= -->
+
+<section class="scanner-section">
+
+<h2>AI Security Scanner</h2>
+
+<p>Test your website for security misconfigurations using ArmourMind AI.</p>
+
+<div class="scan-box">
+
+<input
+type="text"
+id="scanInput"
+placeholder="Enter website URL (example: google.com)"
+>
+
+<button onclick="runScan()">
+Run Security Scan
+</button>
+
+</div>
+
+<div id="scanResults" class="scan-results"></div>
+
+</section>
+
+<!-- ================= CHATBOT ================= -->
+
+<div class="ai-button" onclick="toggleChat()">
+AI Assistant
+</div>
+
+<div id="chatWindow" class="chat-window">
+
+<div class="chat-header">
+<span>ArmourMind AI Assistant</span>
+<button onclick="toggleChat()">✕</button>
+</div>
+
+<div id="chatMessages">
+
+<div class="bot-message">
+Welcome to ArmourMind. How may I assist you?
+</div>
+
+</div>
+
+<div class="chat-input-area">
+
+<input
+id="chatInput"
+placeholder="Ask about cybersecurity..."
+>
+
+<button onclick="handleUserMessage()">
+Send
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<div class="footer-content">
+
+<div>
+<h4>ArmourMind Infotech</h4>
+<p>Autonomous AI Cybersecurity Platform</p>
+</div>
+
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="about.html">About</a></li>
+<li><a href="partners.html">Partners</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+
+<div>
+<h4>Legal</h4>
+<ul>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Terms</a></li>
+</ul>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 ArmourMind Infotech. All Rights Reserved.
+</div>
+
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r151/three.min.js"></script>
+
+<script src="js/xbow-bg.js"></script>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
